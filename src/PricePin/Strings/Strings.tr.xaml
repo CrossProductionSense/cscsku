@@ -1,0 +1,492 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <!-- PricePin UI text: Türkçe (Turkish). Keep {0}, {1} placeholders. Keys missing here fall back to English. -->
+
+    <!-- Menu -->
+    <sys:String x:Key="Menu.HideWidget">Bu widget'ı gizle</sys:String>
+    <sys:String x:Key="Menu.Settings">Ayarlar…</sys:String>
+    <sys:String x:Key="Menu.SwitchToBar">Kayan şeride geç</sys:String>
+    <sys:String x:Key="Menu.SwitchToList">Listeye geç</sys:String>
+    <sys:String x:Key="Menu.Topmost">Her zaman üstte</sys:String>
+    <sys:String x:Key="Menu.ClickThrough">Tıklamaları geçir</sys:String>
+    <sys:String x:Key="Menu.ClickThroughGesture">tepsiden kapatın</sys:String>
+    <sys:String x:Key="Menu.ClickThroughTip">Fare widget'ın içinden geçer. Tepsi simgesinden veya tıklama geçirme kısayoluyla kapatın.</sys:String>
+    <sys:String x:Key="Menu.Exit">PricePin'den çık</sys:String>
+    <sys:String x:Key="Menu.HideWidgets">Widget'ları gizle</sys:String>
+    <sys:String x:Key="Menu.ShowWidgets">Widget'ları göster</sys:String>
+    <sys:String x:Key="Menu.DataSource">Veri kaynağı</sys:String>
+    <sys:String x:Key="Menu.StartWithWindows">Windows ile başlat</sys:String>
+    <sys:String x:Key="Menu.RestartToUpdate">{0} sürümüne güncellemek için yeniden başlat</sys:String>
+
+    <!-- Common -->
+    <sys:String x:Key="Common.Opacity">Opaklık</sys:String>
+    <sys:String x:Key="Common.Lock">Konumu kilitle</sys:String>
+    <sys:String x:Key="Common.Snap">Ekran kenarlarına yapıştır</sys:String>
+    <sys:String x:Key="Common.SnapTip">Serbestçe yerleştirmek için sürüklerken Shift tuşunu basılı tutun.</sys:String>
+    <sys:String x:Key="Common.Reconnect">Yeniden bağlan</sys:String>
+    <sys:String x:Key="Common.Remove">Kaldır</sys:String>
+    <sys:String x:Key="Common.Add">Ekle</sys:String>
+    <sys:String x:Key="Common.Minimize">Küçült</sys:String>
+    <sys:String x:Key="Common.Close">Kapat</sys:String>
+    <sys:String x:Key="Common.Settings">Ayarlar</sys:String>
+    <sys:String x:Key="Common.Options">Seçenekler</sys:String>
+    <sys:String x:Key="Common.HideToTray">Tepsiye gizle</sys:String>
+    <sys:String x:Key="Common.MoveUp">Yukarı taşı</sys:String>
+    <sys:String x:Key="Common.MoveDown">Aşağı taşı</sys:String>
+
+    <!-- Widget -->
+    <sys:String x:Key="Widget.Asset">VARLIK</sys:String>
+    <sys:String x:Key="Widget.Price">FİYAT</sys:String>
+    <sys:String x:Key="Widget.Empty">Henüz coin yok. Eklemek için Ayarlar'ı açın.</sys:String>
+    <sys:String x:Key="Widget.DefaultName">Widget {0}</sys:String>
+    <sys:String x:Key="Widget.FallbackName">Widget</sys:String>
+
+    <!-- Status -->
+    <sys:String x:Key="Status.Live">CANLI</sys:String>
+    <sys:String x:Key="Status.Delayed">GECİKMELİ</sys:String>
+    <sys:String x:Key="Status.Connecting">BAĞLANIYOR</sys:String>
+    <sys:String x:Key="Status.Reconnecting">BAĞLANIYOR</sys:String>
+    <sys:String x:Key="Status.Offline">ÇEVRİMDIŞI</sys:String>
+    <sys:String x:Key="Status.LiveDetail">{0} üzerinden canlı yayın.{1}</sys:String>
+    <sys:String x:Key="Status.PollingDetail">Canlı yayın şu an kullanılamıyor, bu yüzden fiyatlar birkaç saniyede bir {0} üzerinden alınıyor.{1}</sys:String>
+    <sys:String x:Key="Status.ConnectingDetail">{0} bağlantısı kuruluyor…</sys:String>
+    <sys:String x:Key="Status.ReconnectingDetail">{0} bağlantısı kesildi.{1}</sys:String>
+    <sys:String x:Key="Status.OfflineDetail">Hiçbir borsaya ulaşılamıyor.{0} İnternet bağlantınızı kontrol edin.</sys:String>
+    <sys:String x:Key="Status.NoCoins">Hiç coin seçilmedi.</sys:String>
+    <sys:String x:Key="Status.Retry" xml:space="preserve"> {0} içinde yeniden denenecek.</sys:String>
+    <sys:String x:Key="Status.Age" xml:space="preserve"> Son güncelleme {0} önce.</sys:String>
+
+    <!-- Time -->
+    <sys:String x:Key="Time.UnderSecond">&lt;1 sn</sys:String>
+    <sys:String x:Key="Time.Seconds">{0} sn</sys:String>
+    <sys:String x:Key="Time.Minutes">{0} dk</sys:String>
+
+    <!-- Source -->
+    <sys:String x:Key="Source.Auto">Otomatik (en iyisi)</sys:String>
+    <sys:String x:Key="Source.AutoDesc">Önce Binance'i, sonra Coinbase'i, sonra Kraken'ı dener; biri çalışmıyorsa veya bulunduğunuz yerde engelliyse kendiliğinden geçiş yapar.</sys:String>
+    <sys:String x:Key="Source.BinanceDesc">En geniş coin seçeneği. Bazı ülkelerde kullanılamaz.</sys:String>
+    <sys:String x:Key="Source.CoinbaseDesc">Gerçek USD fiyatları. Neredeyse her yerde kullanılabilir.</sys:String>
+    <sys:String x:Key="Source.KrakenDesc">Gerçek USD ve EUR fiyatları. Neredeyse her yerde kullanılabilir.</sys:String>
+
+    <!-- Coin -->
+    <sys:String x:Key="Coin.High">24s en yüksek</sys:String>
+    <sys:String x:Key="Coin.Low">24s en düşük</sys:String>
+    <sys:String x:Key="Coin.Volume">24s hacim</sys:String>
+    <sys:String x:Key="Coin.Source">Kaynak</sys:String>
+
+    <!-- Notify -->
+    <sys:String x:Key="Notify.ClickThroughTitle">Tıklama geçirme açık</sys:String>
+    <sys:String x:Key="Notify.ClickThroughBody">Fare artık widget'ın içinden geçiyor. PricePin tepsi simgesinden veya {0} ile kapatın.</sys:String>
+
+    <!-- Hotkey -->
+    <sys:String x:Key="Hotkey.And" xml:space="preserve"> ve </sys:String>
+    <sys:String x:Key="Hotkey.Failed">{0} ayarlanamadı. Başka bir uygulama kullanıyor olabilir; farklı bir kombinasyon deneyin.</sys:String>
+
+    <!-- Settings -->
+    <sys:String x:Key="Settings.Title">PricePin Ayarları</sys:String>
+    <sys:String x:Key="Settings.Version">Sürüm</sys:String>
+
+    <!-- Nav -->
+    <sys:String x:Key="Nav.General">Genel</sys:String>
+    <sys:String x:Key="Nav.Widgets">Widget'lar</sys:String>
+    <sys:String x:Key="Nav.Coins">Coinler</sys:String>
+    <sys:String x:Key="Nav.Appearance">Görünüm</sys:String>
+    <sys:String x:Key="Nav.Data">Veri ve hakkında</sys:String>
+
+    <!-- Picker -->
+    <sys:String x:Key="Picker.AddList">+ Liste</sys:String>
+    <sys:String x:Key="Picker.AddBar">+ Kayan şerit</sys:String>
+
+    <!-- General -->
+    <sys:String x:Key="General.Startup">BAŞLANGIÇ</sys:String>
+    <sys:String x:Key="General.StartWithWindows">Windows açıldığında PricePin'i başlat</sys:String>
+    <sys:String x:Key="General.Language">DİL</sys:String>
+    <sys:String x:Key="General.LanguageSystem">Windows ile aynı</sys:String>
+    <sys:String x:Key="General.LanguageHint">PricePin'i kendi dilinizde mi görmek istiyorsunuz? Çevirilere GitHub'da katkıda bulunabilirsiniz.</sys:String>
+    <sys:String x:Key="General.Shortcuts">KLAVYE KISAYOLLARI</sys:String>
+    <sys:String x:Key="General.PressShortcut">Kısayola basın</sys:String>
+    <sys:String x:Key="General.ToggleWidgets">Tüm widget'ları göster veya gizle</sys:String>
+    <sys:String x:Key="General.ToggleClickThrough">Tıklama geçirmeyi aç veya kapat</sys:String>
+    <sys:String x:Key="General.ShortcutHint">Bir kutuya tıklayıp tuşlara basın (Ctrl, Alt, Shift veya Win ile bir tuş). Geri tuşu kısayolu siler.</sys:String>
+    <sys:String x:Key="General.Updates">GÜNCELLEMELER</sys:String>
+    <sys:String x:Key="General.AutoUpdate">Güncellemeleri otomatik indir</sys:String>
+
+    <!-- Update -->
+    <sys:String x:Key="Update.CheckNow">Şimdi denetle</sys:String>
+    <sys:String x:Key="Update.Download">İndir</sys:String>
+    <sys:String x:Key="Update.Restart">Güncellemek için yeniden başlat</sys:String>
+    <sys:String x:Key="Update.Portable">Otomatik güncellemeler kurulu sürümde çalışır. Kurulum dosyasını GitHub Releases sayfasından indirin.</sys:String>
+    <sys:String x:Key="Update.Idle">PricePin birkaç saatte bir güncellemeleri denetler.</sys:String>
+    <sys:String x:Key="Update.Checking">Güncellemeler denetleniyor…</sys:String>
+    <sys:String x:Key="Update.UpToDate">En son sürümü kullanıyorsunuz ({0}).</sys:String>
+    <sys:String x:Key="Update.Available">{0} sürümü mevcut.</sys:String>
+    <sys:String x:Key="Update.Downloading">{0} sürümü indiriliyor… %{1}</sys:String>
+    <sys:String x:Key="Update.Ready">{0} sürümü hazır. Güncellemeyi bitirmek için PricePin'i yeniden başlatın.</sys:String>
+    <sys:String x:Key="Update.Failed">Güncellemeler denetlenemedi. {0}</sys:String>
+    <sys:String x:Key="Update.NotifyTitle">PricePin {0} hazır</sys:String>
+    <sys:String x:Key="Update.NotifyBody">Şimdi güncellemek için tepsi menüsünden yeniden başlatın; aksi halde PricePin bir sonraki açılışta güncellenir.</sys:String>
+
+    <!-- Widgets -->
+    <sys:String x:Key="Widgets.Intro">En fazla sekiz tane ekleyin: örneğin bir ekranda liste, diğerinin üstünde kayan şerit.</sys:String>
+    <sys:String x:Key="Widgets.This">BU WIDGET</sys:String>
+    <sys:String x:Key="Widgets.Name">Ad</sys:String>
+    <sys:String x:Key="Widgets.Layout">Düzen</sys:String>
+    <sys:String x:Key="Widgets.List">Liste</sys:String>
+    <sys:String x:Key="Widgets.Bar">Kayan şerit</sys:String>
+    <sys:String x:Key="Widgets.Size">Boyut</sys:String>
+    <sys:String x:Key="Widgets.Small">Küçük</sys:String>
+    <sys:String x:Key="Widgets.Medium">Orta</sys:String>
+    <sys:String x:Key="Widgets.Large">Büyük</sys:String>
+    <sys:String x:Key="Widgets.Show">Bu widget'ı göster</sys:String>
+    <sys:String x:Key="Widgets.BarSection">KAYAN ŞERİT</sys:String>
+    <sys:String x:Key="Widgets.Position">Konum</sys:String>
+    <sys:String x:Key="Widgets.Top">Ekranın üstü</sys:String>
+    <sys:String x:Key="Widgets.Bottom">Altı</sys:String>
+    <sys:String x:Key="Widgets.Floating">Serbest</sys:String>
+    <sys:String x:Key="Widgets.Reserve">Ekran alanı ayır (diğer pencereler üstünü kapatmaz)</sys:String>
+    <sys:String x:Key="Widgets.Width">Genişlik</sys:String>
+    <sys:String x:Key="Widgets.Scroll">Coinleri kaydır</sys:String>
+    <sys:String x:Key="Widgets.Speed">Hız</sys:String>
+    <sys:String x:Key="Widgets.ScrollHint">Fareyle üzerine gelince şerit durur, böylece okuyabilir veya tıklayabilirsiniz.</sys:String>
+    <sys:String x:Key="Widgets.ListSection">LİSTE</sys:String>
+    <sys:String x:Key="Widgets.ShowNames">Coin adlarını göster</sys:String>
+    <sys:String x:Key="Widgets.ShowSparklines">24 saatlik mini grafikleri göster</sys:String>
+    <sys:String x:Key="Widgets.ShowHeadings">Sütun başlıklarını göster</sys:String>
+    <sys:String x:Key="Widgets.Window">PENCERE</sys:String>
+    <sys:String x:Key="Widgets.Topmost">Diğer pencerelerin üstünde kal</sys:String>
+    <sys:String x:Key="Widgets.ClickThrough">Tıklamaları geçir (fare içinden geçer)</sys:String>
+    <sys:String x:Key="Widgets.ClickThroughHint">Buradan, tepsi simgesinden veya {0} ile tekrar kapatın.</sys:String>
+
+    <!-- Coins -->
+    <sys:String x:Key="Coins.ShowIn">FİYAT PARA BİRİMİ</sys:String>
+    <sys:String x:Key="Coins.QuoteHint">Binance'te USD çiftleri yoktur, bu yüzden oradaki USD fiyatları USDT'den gelir. Her coin her para biriminde işlem görmez.</sys:String>
+    <sys:String x:Key="Coins.Reset">Varsayılanlara dön</sys:String>
+    <sys:String x:Key="Coins.Yours">COİNLERİNİZ</sys:String>
+    <sys:String x:Key="Coins.DragHint">Sıralamak için sürükleyin. Her widget'ın kendi listesi vardır.</sys:String>
+    <sys:String x:Key="Coins.Add">COİN EKLE</sys:String>
+    <sys:String x:Key="Coins.Search">Coin arayın veya kontrat adresi yapıştırın</sys:String>
+    <sys:String x:Key="Coins.Already">Zaten eklendi</sys:String>
+    <sys:String x:Key="Coins.AddAnyway">Yine de {0} ekle</sys:String>
+    <sys:String x:Key="Coins.Count">{0} / {1}</sys:String>
+    <sys:String x:Key="Coins.Loading">Coin listesi yükleniyor…</sys:String>
+    <sys:String x:Key="Coins.Loaded">{1} cinsinden {0:N0} coin mevcut</sys:String>
+    <sys:String x:Key="Coins.LoadFailed">Coin listesi yüklenemedi. Sembolünü yazarak yine de coin ekleyebilirsiniz.</sys:String>
+    <sys:String x:Key="Coins.NotListed">Desteklenen borsalarda listelenmiyor</sys:String>
+
+    <!-- Appearance -->
+    <sys:String x:Key="Appearance.Theme">TEMA</sys:String>
+    <sys:String x:Key="Appearance.System">Windows'u izle</sys:String>
+    <sys:String x:Key="Appearance.Dark">Koyu</sys:String>
+    <sys:String x:Key="Appearance.Light">Açık</sys:String>
+    <sys:String x:Key="Appearance.Accent">Vurgu rengi</sys:String>
+
+    <!-- Data -->
+    <sys:String x:Key="Data.Source">VERİ KAYNAĞI</sys:String>
+    <sys:String x:Key="Data.About">HAKKINDA</sys:String>
+    <sys:String x:Key="Data.AboutText">Ücretsiz ve açık kaynak (MIT). Hesap yok, izleme yok: fiyatlar doğrudan herkese açık borsa akışlarından gelir. Coin logoları cryptocurrency-icons (CC0) ve CoinGecko'dan.</sys:String>
+    <sys:String x:Key="Data.Project">GitHub'daki proje sayfası</sys:String>
+    <sys:String x:Key="Data.OpenFolder">Ayarlar klasörünü aç</sys:String>
+
+    <!-- Alerts and tray icon (v1.1) -->
+    <sys:String x:Key="Nav.Alerts">Alarmlar</sys:String>
+    <sys:String x:Key="Menu.Alerts">Fiyat alarmları…</sys:String>
+    <sys:String x:Key="Alerts.New">YENİ ALARM</sys:String>
+    <sys:String x:Key="Alerts.Coin">Coin</sys:String>
+    <sys:String x:Key="Alerts.When">Koşul</sys:String>
+    <sys:String x:Key="Alerts.Above">Üstüne çıkınca</sys:String>
+    <sys:String x:Key="Alerts.Below">Altına inince</sys:String>
+    <sys:String x:Key="Alerts.Rises">24s yükselince</sys:String>
+    <sys:String x:Key="Alerts.Falls">24s düşünce</sys:String>
+    <sys:String x:Key="Alerts.Value">Değer</sys:String>
+    <sys:String x:Key="Alerts.RepeatLabel">Her seferinde tekrarla (aksi halde alarm bir kez çalınca kapanır)</sys:String>
+    <sys:String x:Key="Alerts.AddButton">Alarm ekle</sys:String>
+    <sys:String x:Key="Alerts.Yours">ALARMLARINIZ</sys:String>
+    <sys:String x:Key="Alerts.Empty">Henüz alarm yok. Yukarıdan ekleyin; PricePin açık olduğu sürece size haber verir.</sys:String>
+    <sys:String x:Key="Alerts.Sound">Ses çal</sys:String>
+    <sys:String x:Key="Alerts.Hint">Alarmlar Windows bildirimi olarak görünür. Rahatsız etmeyin modu bunları geciktirebilir.</sys:String>
+    <sys:String x:Key="Alerts.Paused">Duraklatıldı: fiyatlar {0} cinsinden gösteriliyor</sys:String>
+    <sys:String x:Key="Alerts.Repeats">Tekrarlar</sys:String>
+    <sys:String x:Key="Alerts.Once">Bir kez</sys:String>
+    <sys:String x:Key="Alerts.LastFired">son alarm {0}</sys:String>
+    <sys:String x:Key="Alerts.Now">Şu an {0}</sys:String>
+    <sys:String x:Key="Alerts.BadSymbol">BTC gibi bir coin sembolü yazın.</sys:String>
+    <sys:String x:Key="Alerts.BadValue">Sıfırdan büyük bir sayı yazın.</sys:String>
+    <sys:String x:Key="Alerts.TooMany">En fazla {0} alarm kurabilirsiniz.</sys:String>
+    <sys:String x:Key="Alerts.DescAbove">{0} {1} üzerinde</sys:String>
+    <sys:String x:Key="Alerts.DescBelow">{0} {1} altında</sys:String>
+    <sys:String x:Key="Alerts.DescRises">{0} 24 saatte +%{1}</sys:String>
+    <sys:String x:Key="Alerts.DescFalls">{0} 24 saatte −%{1}</sys:String>
+    <sys:String x:Key="Alerts.NotifyLine">Şu an {0}</sys:String>
+    <sys:String x:Key="Alerts.NotifyLineChange">Şu an {0} · {1} (24s)</sys:String>
+    <sys:String x:Key="Alerts.NotifyMany">{0} fiyat alarmı</sys:String>
+    <sys:String x:Key="Tray.Title">TEPSİ SİMGESİ</sys:String>
+    <sys:String x:Key="Tray.Logo">PricePin logosu</sys:String>
+    <sys:String x:Key="Tray.Hint">Bir coinin fiyatını görev çubuğunun bildirim alanında gösterin: 24 saatte yükselişteyse yeşil, düşüşteyse kırmızı.</sys:String>
+
+    <!-- Portfolio and privacy (v1.2) -->
+    <sys:String x:Key="Nav.Portfolio">Portföy</sys:String>
+    <sys:String x:Key="Menu.Privacy">Tutarları gizle</sys:String>
+    <sys:String x:Key="General.TogglePrivacy">Portföy tutarlarını gizle veya göster</sys:String>
+    <sys:String x:Key="Portfolio.Total">TOPLAM DEĞER</sys:String>
+    <sys:String x:Key="Portfolio.Today">24s</sys:String>
+    <sys:String x:Key="Portfolio.Profit">Kâr / zarar</sys:String>
+    <sys:String x:Key="Portfolio.Add">VARLIK EKLE</sys:String>
+    <sys:String x:Key="Portfolio.Amount">Miktar</sys:String>
+    <sys:String x:Key="Portfolio.Cost">Ort. alış fiyatı</sys:String>
+    <sys:String x:Key="Portfolio.Optional">isteğe bağlı, {0} cinsinden</sys:String>
+    <sys:String x:Key="Portfolio.AddButton">Ekle</sys:String>
+    <sys:String x:Key="Portfolio.Yours">VARLIKLARINIZ</sys:String>
+    <sys:String x:Key="Portfolio.Empty">Henüz bir şey yok. Sahip olduklarınızı ekleyin, değerleri widget'larınızda canlı görünsün.</sys:String>
+    <sys:String x:Key="Portfolio.Privacy">Gizlilik modu: miktarları ve değerleri gizle</sys:String>
+    <sys:String x:Key="Portfolio.PrivacyHint">Ekran paylaşımı ve yayın için. Fiyatlar görünür kalır. İstediğiniz an {0} ile açıp kapatın.</sys:String>
+    <sys:String x:Key="Portfolio.LocalNote">Varlıklarınız yalnızca bu bilgisayarda, ayarlar dosyasında saklanır. Hiçbir yere gönderilmez.</sys:String>
+    <sys:String x:Key="Portfolio.BadAmount">Sıfırdan büyük bir miktar yazın.</sys:String>
+    <sys:String x:Key="Portfolio.TooMany">En fazla {0} coin izleyebilirsiniz.</sys:String>
+    <sys:String x:Key="Portfolio.Summary">Portföy {0} {1}</sys:String>
+    <sys:String x:Key="Portfolio.Widget">PORTFÖY</sys:String>
+    <sys:String x:Key="Widgets.ShowHoldings">Varlıklarımı ve portföy toplamını göster</sys:String>
+    <sys:String x:Key="Portfolio.ValueColumn">Değer</sys:String>
+
+    <!-- Charts and market overview (v1.3) -->
+    <sys:String x:Key="Menu.Market">Piyasa özeti…</sys:String>
+    <sys:String x:Key="Coin.ChartHint">Grafik için çift tıklayın</sys:String>
+    <sys:String x:Key="Detail.Day">1G</sys:String>
+    <sys:String x:Key="Detail.Week">1H</sys:String>
+    <sys:String x:Key="Detail.Month">1A</sys:String>
+    <sys:String x:Key="Detail.Year">1Y</sys:String>
+    <sys:String x:Key="Detail.High">En yüksek</sys:String>
+    <sys:String x:Key="Detail.Low">En düşük</sys:String>
+    <sys:String x:Key="Detail.Change">Değişim</sys:String>
+    <sys:String x:Key="Detail.Volume">Hacim</sys:String>
+    <sys:String x:Key="Detail.Source">Grafik: {0}</sys:String>
+    <sys:String x:Key="Detail.Loading">Grafik yükleniyor…</sys:String>
+    <sys:String x:Key="Detail.NoData">Hiçbir borsada {1} cinsinden {0} grafiği yok. Ayarlar → Coinler'den başka bir para birimi deneyin.</sys:String>
+    <sys:String x:Key="Detail.SetAlert">Alarm kur</sys:String>
+    <sys:String x:Key="Detail.AddHolding">Portföye ekle</sys:String>
+    <sys:String x:Key="Market.Title">Piyasa özeti</sys:String>
+    <sys:String x:Key="Market.Cap">TOPLAM KRİPTO PİYASA DEĞERİ</sys:String>
+    <sys:String x:Key="Market.BtcDominance">BTC HAKİMİYETİ</sys:String>
+    <sys:String x:Key="Market.EthDominance">ETH HAKİMİYETİ</sys:String>
+    <sys:String x:Key="Market.FearGreed">KORKU VE AÇGÖZLÜLÜK ENDEKSİ</sys:String>
+    <sys:String x:Key="Market.ExtremeFear">Aşırı korku</sys:String>
+    <sys:String x:Key="Market.Fear">Korku</sys:String>
+    <sys:String x:Key="Market.Neutral">Nötr</sys:String>
+    <sys:String x:Key="Market.Greed">Açgözlülük</sys:String>
+    <sys:String x:Key="Market.ExtremeGreed">Aşırı açgözlülük</sys:String>
+    <sys:String x:Key="Market.YourCoins">COİNLERİNİZ BUGÜN</sys:String>
+    <sys:String x:Key="Market.Gainers">En çok yükselenler</sys:String>
+    <sys:String x:Key="Market.Losers">En çok düşenler</sys:String>
+    <sys:String x:Key="Market.Updated">{0} itibarıyla.</sys:String>
+    <sys:String x:Key="Market.Sources">Piyasa verileri CoinGecko'dan, Korku ve Açgözlülük Endeksi alternative.me'den.</sys:String>
+    <sys:String x:Key="Market.LoadFailed">Piyasa verileri şu an yüklenemedi. Birkaç dakika içinde tekrar denenecek.</sys:String>
+
+    <!-- v1.4: DEX tokens, quick search, change period -->
+    <sys:String x:Key="Coin.Chain">Ağ</sys:String>
+    <sys:String x:Key="Coin.MarketCap">Piyasa değeri</sys:String>
+    <sys:String x:Key="Coin.Liquidity">Likidite</sys:String>
+    <sys:String x:Key="Period.Hour">1s</sys:String>
+    <sys:String x:Key="Period.Day">24s</sys:String>
+    <sys:String x:Key="Period.Week">7g</sys:String>
+    <sys:String x:Key="Period.HourLong">Son 1 saat</sys:String>
+    <sys:String x:Key="Period.DayLong">Son 24 saat</sys:String>
+    <sys:String x:Key="Period.WeekLong">Son 7 gün</sys:String>
+    <sys:String x:Key="Widgets.Change">Değişim süresi</sys:String>
+    <sys:String x:Key="Widgets.ChangeHint">Değişim ve küçük grafik bu süreyi gösterir. Alarmlar ve portföy her zaman 24 saati kullanır.</sys:String>
+    <sys:String x:Key="Menu.ShowChange">Değişim süresi</sys:String>
+    <sys:String x:Key="Menu.QuickSearch">Hızlı arama…</sys:String>
+    <sys:String x:Key="General.QuickSearch">Hızlı aramayı aç</sys:String>
+    <sys:String x:Key="Coins.DexLiquidity">Likidite {0}</sys:String>
+    <sys:String x:Key="Coins.DexSearching">DEX tokenları aranıyor…</sys:String>
+    <sys:String x:Key="Coins.DexFailed">DexScreener'a ulaşılamadı, bu yüzden DEX tokenları şu an gösterilemiyor.</sys:String>
+    <sys:String x:Key="Coins.DexNone">Yeterli likiditeye sahip eşleşen DEX tokenı yok.</sys:String>
+    <sys:String x:Key="Coins.DexHint">Solana, Base, BNB Chain, Ethereum ve diğer ağlardaki tokenlar da çıkar. Kontrat adresi de yapıştırabilirsiniz.</sys:String>
+    <sys:String x:Key="Detail.OpenDex">Bu havuzu DexScreener'da aç</sys:String>
+    <sys:String x:Key="Quick.Title">Hızlı arama</sys:String>
+    <sys:String x:Key="Quick.Placeholder">Herhangi bir coin arayın veya kontrat adresi yapıştırın</sys:String>
+    <sys:String x:Key="Quick.Chart">Grafiği aç</sys:String>
+    <sys:String x:Key="Quick.AddToWidget">Widget'a ekle</sys:String>
+    <sys:String x:Key="Quick.Added">{0} widget'ına eklendi.</sys:String>
+    <sys:String x:Key="Quick.AlreadyIn">Zaten {0} içinde.</sys:String>
+    <sys:String x:Key="Quick.Full">{0} dolu. Önce Ayarlar'dan bir coin kaldırın.</sys:String>
+    <sys:String x:Key="Quick.NothingFound">Hiçbir şey bulunamadı.</sys:String>
+    <sys:String x:Key="Quick.Keys">↑↓ seç · Enter grafik · Ctrl+Enter ekle · Esc kapat</sys:String>
+    <!-- v1.5: haberler, balina ve likidasyon radarı, ağ ücretleri -->
+    <sys:String x:Key="Menu.Pulse">Haberler, balinalar ve ücretler…</sys:String>
+    <sys:String x:Key="Menu.ShowNews">Haber başlıklarını göster</sys:String>
+    <sys:String x:Key="Menu.ShowFees">Ağ ücretlerini göster</sys:String>
+    <sys:String x:Key="Widgets.ShowNews">Son kripto haber başlıklarını göster</sys:String>
+    <sys:String x:Key="Widgets.ShowFees">Bitcoin ve Ethereum ağ ücretlerini göster</sys:String>
+    <sys:String x:Key="Pulse.Title">Haberler, balinalar, ücretler, takvim ve oranlar</sys:String>
+    <sys:String x:Key="Pulse.News">Haberler</sys:String>
+    <sys:String x:Key="Pulse.Radar">Balinalar</sys:String>
+    <sys:String x:Key="Pulse.Fees">Ücretler</sys:String>
+    <sys:String x:Key="Ago.Now">az önce</sys:String>
+    <sys:String x:Key="Ago.Minutes">{0} dk önce</sys:String>
+    <sys:String x:Key="Ago.Hours">{0} sa önce</sys:String>
+    <sys:String x:Key="Ago.Days">{0} gün önce</sys:String>
+    <sys:String x:Key="News.OnlyMyCoins">Yalnızca coinlerimle ilgili haberler</sys:String>
+    <sys:String x:Key="News.NotifyHeld">Elimdeki coinlerle ilgili haberlerde bildir</sys:String>
+    <sys:String x:Key="News.Loading">Başlıklar yükleniyor…</sys:String>
+    <sys:String x:Key="News.Offline">Haber sitelerine ulaşılamadı. Birkaç dakika içinde yeniden denenecek.</sys:String>
+    <sys:String x:Key="News.SomeFeeds">{1} haber sitesinden {0} tanesi yanıt verdi.</sys:String>
+    <sys:String x:Key="News.NoneForMyCoins">Coinlerinizle ilgili yeni başlık yok.</sys:String>
+    <sys:String x:Key="News.OpenTip">Haberi tarayıcıda aç</sys:String>
+    <sys:String x:Key="News.Sources">Başlıklar CoinDesk, Cointelegraph, Decrypt, The Block ve Bitcoin Magazine'den, 5 dakikada bir yenilenir.</sys:String>
+    <sys:String x:Key="News.NotifyTitle">{0} hakkında haber</sys:String>
+    <sys:String x:Key="News.NotifyMany">Coinlerinizle ilgili {0} yeni başlık</sys:String>
+    <sys:String x:Key="Radar.WhaleBuy">balina alımı</sys:String>
+    <sys:String x:Key="Radar.WhaleSell">balina satışı</sys:String>
+    <sys:String x:Key="Radar.LongLiquidated">long likidasyonu</sys:String>
+    <sys:String x:Key="Radar.ShortLiquidated">short likidasyonu</sys:String>
+    <sys:String x:Key="Radar.Detail">{0}, {1}</sys:String>
+    <sys:String x:Key="Radar.LongsHour">LONG LİKİDASYONLARI · 1S</sys:String>
+    <sys:String x:Key="Radar.ShortsHour">SHORT LİKİDASYONLARI · 1S</sys:String>
+    <sys:String x:Key="Radar.BuysHour">BALİNA ALIMLARI · 1S</sys:String>
+    <sys:String x:Key="Radar.SellsHour">BALİNA SATIŞLARI · 1S</sys:String>
+    <sys:String x:Key="Radar.All">Tümü</sys:String>
+    <sys:String x:Key="Radar.Whales">Balinalar</sys:String>
+    <sys:String x:Key="Radar.Liquidations">Likidasyonlar</sys:String>
+    <sys:String x:Key="Radar.Listening">Dinleniyor… büyük işlemler ve likidasyonlar gerçekleştikçe burada görünür.</sys:String>
+    <sys:String x:Key="Radar.Settings">Radar ayarları</sys:String>
+    <sys:String x:Key="Radar.MinWhale">En küçük balina işlemi</sys:String>
+    <sys:String x:Key="Radar.MinLiquidation">En küçük likidasyon</sys:String>
+    <sys:String x:Key="Radar.OnlyMyCoins">Yalnızca coinlerim</sys:String>
+    <sys:String x:Key="Radar.Notify">Çok büyük olaylarda bildir</sys:String>
+    <sys:String x:Key="Radar.Sources">İşlemler {0} spot, likidasyonlar {1} vadeli piyasasından.</sys:String>
+    <sys:String x:Key="Radar.Waiting">Henüz veri gelmedi: {0}. Hâlâ bağlanıyor ya da bu ağda engelli.</sys:String>
+    <sys:String x:Key="Radar.WaitingTrades">işlemler</sys:String>
+    <sys:String x:Key="Radar.WaitingLiquidations">likidasyonlar</sys:String>
+    <sys:String x:Key="Fees.Title">Ağ ücretleri</sys:String>
+    <sys:String x:Key="Fees.Bitcoin">BITCOIN · SAT/VB</sys:String>
+    <sys:String x:Key="Fees.Ethereum">ETHEREUM GAS</sys:String>
+    <sys:String x:Key="Fees.Fastest">Sonraki blok</sys:String>
+    <sys:String x:Key="Fees.HalfHour">30 dk</sys:String>
+    <sys:String x:Key="Fees.Hour">1 saat</sys:String>
+    <sys:String x:Key="Fees.Economy">Ekonomik</sys:String>
+    <sys:String x:Key="Fees.Base">Taban ücret</sys:String>
+    <sys:String x:Key="Fees.Tip">Bahşiş</sys:String>
+    <sys:String x:Key="Fees.SatVb">{0} sat/vB</sys:String>
+    <sys:String x:Key="Fees.Gwei">{0} gwei</sys:String>
+    <sys:String x:Key="Fees.BtcCost">Tipik bir ödeme şu an yaklaşık {0}.</sys:String>
+    <sys:String x:Key="Fees.EthCost">ETH göndermek şu an yaklaşık {0}.</sys:String>
+    <sys:String x:Key="Fees.Alerts">ÜCRET ALARMLARI</sys:String>
+    <sys:String x:Key="Fees.GasBelow">Ethereum gas bu değere eşit ya da altındaysa bildir</sys:String>
+    <sys:String x:Key="Fees.BtcBelow">Bitcoin ücreti bu değere eşit ya da altındaysa bildir</sys:String>
+    <sys:String x:Key="Fees.Off">kapalı</sys:String>
+    <sys:String x:Key="Fees.AlertsHint">Kapatmak için boş bırakın. Bir kez bildirilir; yenisi ancak ücretler yeniden yükseldikten sonra gelir.</sys:String>
+    <sys:String x:Key="Fees.GasAlertTitle">Ethereum gas {0} gwei altında</sys:String>
+    <sys:String x:Key="Fees.BtcAlertTitle">Bitcoin ücreti {0} sat/vB altında</sys:String>
+    <sys:String x:Key="Fees.AlertBody">Şu an {0}. {1}</sys:String>
+    <sys:String x:Key="Fees.Offline">Ücret kaynaklarına ulaşılamadı. Bir dakika içinde yeniden denenecek.</sys:String>
+    <sys:String x:Key="Fees.Sources">Bitcoin ücretleri mempool.space'ten, Ethereum gas açık Ethereum düğümlerinden. Dakikada bir yenilenir.</sys:String>
+    <!-- v1.6: anonim kullanım sayımı (varsayılan açık, kapatılabilir) -->
+    <sys:String x:Key="Usage.Title">PricePin kullanıcılarını anonim olarak sayar</sys:String>
+    <sys:String x:Key="Usage.Body">PricePin ücretsizdir ve boş zamanlarda geliştiriliyor. Kabaca kaç kişinin kullandığını ve hangi Windows sürümlerinin olduğunu bilmek, neye öncelik verileceğine karar vermeye yardımcı olur. Bu yüzden PricePin günde bir kez anonim bir "çalışıyorum" mesajı gönderir.</sys:String>
+    <sys:String x:Key="Usage.WhatSent">GÖNDERİLENLER</sys:String>
+    <sys:String x:Key="Usage.Sent">PricePin sürümü, Windows sürümünüz, uygulamanın dili ve kurulu mu taşınabilir mi olduğu. Bilgiler, IP adresi veya cihaz kimliği saklamayan Aptabase'e gider.</sys:String>
+    <sys:String x:Key="Usage.WhatNot">ASLA GÖNDERİLMEYENLER</sys:String>
+    <sys:String x:Key="Usage.NotSent">Coinleriniz, alarmlarınız, varlıklarınız, ayarlarınız, adınız veya yazdığınız herhangi bir şey.</sys:String>
+    <sys:String x:Key="Usage.Later">Şimdi ya da istediğiniz zaman Ayarlar → Genel'den kapatabilirsiniz.</sys:String>
+    <sys:String x:Key="Usage.Yes">Tamam</sys:String>
+    <sys:String x:Key="Usage.No">Kapat</sys:String>
+    <sys:String x:Key="Usage.Section">KULLANIM İSTATİSTİKLERİ</sys:String>
+    <sys:String x:Key="Usage.Toggle">Günlük anonim kullanım sayımı gönder</sys:String>
+    <sys:String x:Key="Usage.Hint">Günde bir kez: PricePin sürümü, Windows sürümü, dil ve kurulum türü. Coinleriniz, alarmlarınız, varlıklarınız veya yazdıklarınız asla gönderilmez.</sys:String>
+
+    <!-- v1.7: calendar and smart alerts -->
+    <sys:String x:Key="Menu.Calendar">Etkinlik takvimi…</sys:String>
+    <sys:String x:Key="Menu.ShowEvents">Sonraki etkinliği göster</sys:String>
+    <sys:String x:Key="Widgets.ShowEvents">Sonraki büyük piyasa etkinliğine geri sayımı göster</sys:String>
+    <sys:String x:Key="Pulse.Calendar">Takvim</sys:String>
+    <sys:String x:Key="Calendar.NextHalving">SONRAKİ BITCOIN HALVING</sys:String>
+    <sys:String x:Key="Calendar.HalvingDate">Tahmini tarih: {0}</sys:String>
+    <sys:String x:Key="Calendar.HalvingDetail">Blok {0} · {1} blok kaldı</sys:String>
+    <sys:String x:Key="Calendar.Halving">Bitcoin halving</sys:String>
+    <sys:String x:Key="Calendar.Fomc">Fed faiz kararı</sys:String>
+    <sys:String x:Key="Calendar.Cpi">ABD enflasyonu (TÜFE)</sys:String>
+    <sys:String x:Key="Calendar.Remind">Etkinlik başlamadan önce hatırlat</sys:String>
+    <sys:String x:Key="Calendar.RemindOff">Kapalı</sys:String>
+    <sys:String x:Key="Calendar.RemindMinutes">{0} dk</sys:String>
+    <sys:String x:Key="Calendar.Remind1h">1 saat</sys:String>
+    <sys:String x:Key="Calendar.AllCountries">Sadece ABD değil, diğer ülkeleri de göster</sys:String>
+    <sys:String x:Key="Calendar.Forecast">Beklenti {0}</sys:String>
+    <sys:String x:Key="Calendar.Previous">Önceki {0}</sys:String>
+    <sys:String x:Key="Calendar.Loading">Takvim yükleniyor…</sys:String>
+    <sys:String x:Key="Calendar.Empty">Yakında büyük bir etkinlik yok.</sys:String>
+    <sys:String x:Key="Calendar.SourcesDown">{0} kaynağına ulaşılamadı. Mevcut olanlar gösteriliyor.</sys:String>
+    <sys:String x:Key="Calendar.RemindTitle">{0} {1}</sys:String>
+    <sys:String x:Key="Calendar.Now">şimdi</sys:String>
+    <sys:String x:Key="Calendar.Started">başladı</sys:String>
+    <sys:String x:Key="Calendar.InMinutes">{0} dk sonra</sys:String>
+    <sys:String x:Key="Calendar.InHours">{0} sa {1} dk sonra</sys:String>
+    <sys:String x:Key="Calendar.InDays">{0} g {1} sa sonra</sys:String>
+    <sys:String x:Key="Calendar.InDaysOnly">{0} gün sonra</sys:String>
+    <sys:String x:Key="Calendar.Today">Bugün</sys:String>
+    <sys:String x:Key="Calendar.Tomorrow">Yarın</sys:String>
+    <sys:String x:Key="Calendar.Sources">Bu haftanın önemli verileri Forex Factory'den, Fed ve TÜFE tarihleri Federal Reserve ve BLS'ten, halving tahmini mempool.space'ten. Saatler senin saat diliminde.</sys:String>
+    <sys:String x:Key="Pulse.Odds">Oranlar</sys:String>
+    <sys:String x:Key="Menu.Odds">Tahmin oranları…</sys:String>
+    <sys:String x:Key="Menu.ShowOdds">Tahmin oranlarını göster</sys:String>
+    <sys:String x:Key="Widgets.ShowOdds">Sabitlediğin tahmin piyasasının oranını göster</sys:String>
+    <sys:String x:Key="Odds.OnlyMyCoins">Yalnızca coinlerimle ilgili piyasalar</sys:String>
+    <sys:String x:Key="Odds.NotifyMoves">Sabitlenmiş bir piyasa 10 puan oynarsa bildir</sys:String>
+    <sys:String x:Key="Odds.Loading">Oranlar yükleniyor…</sys:String>
+    <sys:String x:Key="Odds.Offline">Polymarket ve Kalshi'ye ulaşılamadı. Bağlantını kontrol et.</sys:String>
+    <sys:String x:Key="Odds.SourceDown">{0} kaynağına ulaşılamadı. Diğer piyasa gösteriliyor.</sys:String>
+    <sys:String x:Key="Odds.NoneForMyCoins">Şu anda coinlerinle ilgili piyasa yok.</sys:String>
+    <sys:String x:Key="Odds.Pin">En üste sabitle ve büyük hareketleri izle</sys:String>
+    <sys:String x:Key="Odds.Unpin">Sabitlemeyi kaldır</sys:String>
+    <sys:String x:Key="Odds.OpenTip">Bu piyasayı tarayıcıda aç</sys:String>
+    <sys:String x:Key="Odds.Yes">Evet</sys:String>
+    <sys:String x:Key="Odds.Points">{0} puan</sys:String>
+    <sys:String x:Key="Odds.Volume">bugün {0}</sys:String>
+    <sys:String x:Key="Odds.Ends">{0} bitiyor</sys:String>
+    <sys:String x:Key="Odds.EndsOn">{0} bitiyor</sys:String>
+    <sys:String x:Key="Odds.MoveTitle">Oran değişti: {0}</sys:String>
+    <sys:String x:Key="Odds.MoveBody">{0}{1} → {2} ({3})</sys:String>
+    <sys:String x:Key="Odds.Sources">Oranlar Polymarket ve Kalshi'den: alıcıların her cevap için ödediği fiyat, verdikleri ihtimal olarak okunur. İnsanların ne üzerine bahis yaptığını gösterir, yatırım tavsiyesi değildir. 5 dakikada bir yenilenir.</sys:String>
+    <sys:String x:Key="Smart.Title">AKILLI UYARILAR</sys:String>
+    <sys:String x:Key="Smart.Hint">Widget'larındaki ve portföyündeki coinleri izler, olağan dışı bir şey olduğunda haber verir.</sys:String>
+    <sys:String x:Key="Smart.FastMove">Bir coin hızlı hareket ettiğinde bildir</sys:String>
+    <sys:String x:Key="Smart.Within">içinde</sys:String>
+    <sys:String x:Key="Smart.Minutes">{0} dk</sys:String>
+    <sys:String x:Key="Smart.OneHour">1 saat</sys:String>
+    <sys:String x:Key="Smart.VolumeSpike">Hacim patlamalarını bildir</sys:String>
+    <sys:String x:Key="Smart.NormalVolume">normal saatlik hacmi</sys:String>
+    <sys:String x:Key="Smart.NewListings">Bir borsa yeni coin listelediğinde bildir</sys:String>
+    <sys:String x:Key="Smart.ListingsHint">Binance, Coinbase, Kraken ve Bybit'i 30 dakikada bir kontrol eder.</sys:String>
+    <sys:String x:Key="Smart.MoveUpTitle">{0}, {2} içinde %{1} yükseldi</sys:String>
+    <sys:String x:Key="Smart.MoveDownTitle">{0}, {2} içinde %{1} düştü</sys:String>
+    <sys:String x:Key="Smart.MoveBody">{0} → {1}</sys:String>
+    <sys:String x:Key="Smart.VolumeTitle">{0} hacim patlaması: normalin {1} katı</sys:String>
+    <sys:String x:Key="Smart.VolumeBody">Son bir saatte ortalama bir saatin {0} katı işlem gördü. Fiyat o saatte {1} ({2}).</sys:String>
+    <sys:String x:Key="Smart.ListingTitle">{0} borsasında yeni: {1}</sys:String>
+    <sys:String x:Key="Smart.ListingBody">{0}, {1} borsasında işlem görmeye başladı.</sys:String>
+    <sys:String x:Key="Smart.ListingsTitle">{0} yeni coin listelendi</sys:String>
+    <sys:String x:Key="Pulse.Chain">Zincir</sys:String>
+    <sys:String x:Key="Chain.Intro">Whale Alert'in yakaladığı Bitcoin, Ethereum, Solana ve diğer zincirlerdeki büyük transferler: borsalara giren (satılabilecek) ve borsalardan çıkan coinler, yeni basılan stablecoinler. Ayrıca Bitcoin sahip istatistikleri ve günün öne çıkan haberleri.</sys:String>
+    <sys:String x:Key="Chain.Unofficial">Bu, resmî bir API değil, whale-alert.io'nun kendi sitesinde gösterdiği verileri okur; bu yüzden her an çalışmayı bırakabilir. PricePin, Whale Alert tarafından yapılmamıştır. Siz açana kadar hiçbir şey indirilmez.</sys:String>
+    <sys:String x:Key="Chain.TurnOn">Whale Alert verilerini göster</sys:String>
+    <sys:String x:Key="Chain.OnlyMyCoins">Yalnızca coinlerimin transferleri</sys:String>
+    <sys:String x:Key="Chain.Notify">Şu tutar ve üzerindeki transferleri bildir</sys:String>
+    <sys:String x:Key="Chain.Loading">Whale Alert verileri yükleniyor…</sys:String>
+    <sys:String x:Key="Chain.Offline">Whale Alert'e ulaşılamadı. Bir dakika içinde yeniden denenecek.</sys:String>
+    <sys:String x:Key="Chain.Blocked">Whale Alert ağınızdan gelen isteği reddetti. Daha sonra yeniden denenecek.</sys:String>
+    <sys:String x:Key="Chain.NoneForMyCoins">Henüz coinlerinizde büyük transfer yok.</sys:String>
+    <sys:String x:Key="Chain.Transfers">Büyük transferler</sys:String>
+    <sys:String x:Key="Chain.Stories">Öne çıkan haberler</sys:String>
+    <sys:String x:Key="Chain.AvgBuy">BTC ortalama alış fiyatı</sys:String>
+    <sys:String x:Key="Chain.ProfitRatio">BTC kâr oranı</sys:String>
+    <sys:String x:Key="Chain.Realized">BTC gerçekleşen kâr</sys:String>
+    <sys:String x:Key="Chain.Volume">BTC zincir içi hacim</sys:String>
+    <sys:String x:Key="Chain.Holders">BTC arzı: kısa vadeli ve uzun vadeli sahipler</sys:String>
+    <sys:String x:Key="Chain.HoldersSplit">%{0} kısa vadeli · %{1} uzun vadeli</sys:String>
+    <sys:String x:Key="Chain.AvgBuyTip">Her bitcoinin en son el değiştirdiği ortalama fiyat. Fiyat bunun altındaysa ortalama sahip zararda demektir.</sys:String>
+    <sys:String x:Key="Chain.ProfitRatioTip">Kârla harcanan coinlerin zararla harcananlara oranı. 1'in üzerinde, satanlar ortalamada kâr alıyor demektir.</sys:String>
+    <sys:String x:Key="Chain.RealizedTip">Hareket eden coinlerin kilitlediği kâr eksi zarar.</sys:String>
+    <sys:String x:Key="Chain.NotifyTitle">{0} transfer edildi ({1})</sys:String>
+    <sys:String x:Key="Chain.OpenTip">Bu işlemi whale-alert.io'da aç</sys:String>
+    <sys:String x:Key="Chain.Sources">Veriler whale-alert.io'dan; bu sekme açıkken her dakika yenilenir. Değişimler bir önceki güne göredir.</sys:String>
+    <sys:String x:Key="Chain.Settings">Ayarlar</sys:String>
+</ResourceDictionary>

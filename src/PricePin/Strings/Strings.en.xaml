@@ -1,0 +1,492 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <!-- PricePin UI text: English. Keep {0}, {1} placeholders. Keys missing here fall back to English. -->
+
+    <!-- Menu -->
+    <sys:String x:Key="Menu.HideWidget">Hide this widget</sys:String>
+    <sys:String x:Key="Menu.Settings">Settings…</sys:String>
+    <sys:String x:Key="Menu.SwitchToBar">Switch to ticker bar</sys:String>
+    <sys:String x:Key="Menu.SwitchToList">Switch to list</sys:String>
+    <sys:String x:Key="Menu.Topmost">Stay on top</sys:String>
+    <sys:String x:Key="Menu.ClickThrough">Click-through</sys:String>
+    <sys:String x:Key="Menu.ClickThroughGesture">off via tray</sys:String>
+    <sys:String x:Key="Menu.ClickThroughTip">The mouse passes through the widget. Turn it off from the tray icon or with the click-through shortcut.</sys:String>
+    <sys:String x:Key="Menu.Exit">Exit PricePin</sys:String>
+    <sys:String x:Key="Menu.HideWidgets">Hide widgets</sys:String>
+    <sys:String x:Key="Menu.ShowWidgets">Show widgets</sys:String>
+    <sys:String x:Key="Menu.DataSource">Data source</sys:String>
+    <sys:String x:Key="Menu.StartWithWindows">Start with Windows</sys:String>
+    <sys:String x:Key="Menu.RestartToUpdate">Restart to update to {0}</sys:String>
+
+    <!-- Common -->
+    <sys:String x:Key="Common.Opacity">Opacity</sys:String>
+    <sys:String x:Key="Common.Lock">Lock position</sys:String>
+    <sys:String x:Key="Common.Snap">Snap to screen edges</sys:String>
+    <sys:String x:Key="Common.SnapTip">Hold Shift while dragging to place the widget freely.</sys:String>
+    <sys:String x:Key="Common.Reconnect">Reconnect</sys:String>
+    <sys:String x:Key="Common.Remove">Remove</sys:String>
+    <sys:String x:Key="Common.Add">Add</sys:String>
+    <sys:String x:Key="Common.Minimize">Minimize</sys:String>
+    <sys:String x:Key="Common.Close">Close</sys:String>
+    <sys:String x:Key="Common.Settings">Settings</sys:String>
+    <sys:String x:Key="Common.Options">Options</sys:String>
+    <sys:String x:Key="Common.HideToTray">Hide to tray</sys:String>
+    <sys:String x:Key="Common.MoveUp">Move up</sys:String>
+    <sys:String x:Key="Common.MoveDown">Move down</sys:String>
+
+    <!-- Widget -->
+    <sys:String x:Key="Widget.Asset">ASSET</sys:String>
+    <sys:String x:Key="Widget.Price">PRICE</sys:String>
+    <sys:String x:Key="Widget.Empty">No coins yet. Open Settings to add some.</sys:String>
+    <sys:String x:Key="Widget.DefaultName">Widget {0}</sys:String>
+    <sys:String x:Key="Widget.FallbackName">Widget</sys:String>
+
+    <!-- Status -->
+    <sys:String x:Key="Status.Live">LIVE</sys:String>
+    <sys:String x:Key="Status.Delayed">DELAYED</sys:String>
+    <sys:String x:Key="Status.Connecting">CONNECTING</sys:String>
+    <sys:String x:Key="Status.Reconnecting">RECONNECTING</sys:String>
+    <sys:String x:Key="Status.Offline">OFFLINE</sys:String>
+    <sys:String x:Key="Status.LiveDetail">Streaming live from {0}.{1}</sys:String>
+    <sys:String x:Key="Status.PollingDetail">Streaming isn't available right now, so prices are fetched from {0} every few seconds.{1}</sys:String>
+    <sys:String x:Key="Status.ConnectingDetail">Connecting to {0}…</sys:String>
+    <sys:String x:Key="Status.ReconnectingDetail">The connection to {0} was interrupted.{1}</sys:String>
+    <sys:String x:Key="Status.OfflineDetail">Can't reach any exchange.{0} Check your internet connection.</sys:String>
+    <sys:String x:Key="Status.NoCoins">No coins selected.</sys:String>
+    <sys:String x:Key="Status.Retry" xml:space="preserve"> Retrying in {0}.</sys:String>
+    <sys:String x:Key="Status.Age" xml:space="preserve"> Last update {0} ago.</sys:String>
+
+    <!-- Time -->
+    <sys:String x:Key="Time.UnderSecond">&lt;1s</sys:String>
+    <sys:String x:Key="Time.Seconds">{0}s</sys:String>
+    <sys:String x:Key="Time.Minutes">{0}m</sys:String>
+
+    <!-- Source -->
+    <sys:String x:Key="Source.Auto">Automatic (best available)</sys:String>
+    <sys:String x:Key="Source.AutoDesc">Tries Binance, then Coinbase, then Kraken, and switches by itself if one is down or blocked where you are.</sys:String>
+    <sys:String x:Key="Source.BinanceDesc">Largest choice of coins. Not available in some countries.</sys:String>
+    <sys:String x:Key="Source.CoinbaseDesc">Real USD prices. Available almost everywhere.</sys:String>
+    <sys:String x:Key="Source.KrakenDesc">Real USD and EUR prices. Available almost everywhere.</sys:String>
+
+    <!-- Coin -->
+    <sys:String x:Key="Coin.High">24h high</sys:String>
+    <sys:String x:Key="Coin.Low">24h low</sys:String>
+    <sys:String x:Key="Coin.Volume">24h volume</sys:String>
+    <sys:String x:Key="Coin.Source">Source</sys:String>
+
+    <!-- Notify -->
+    <sys:String x:Key="Notify.ClickThroughTitle">Click-through is on</sys:String>
+    <sys:String x:Key="Notify.ClickThroughBody">The mouse now passes through the widget. Turn it off from the PricePin tray icon or with {0}.</sys:String>
+
+    <!-- Hotkey -->
+    <sys:String x:Key="Hotkey.And" xml:space="preserve"> and </sys:String>
+    <sys:String x:Key="Hotkey.Failed">{0} couldn't be set. Another app may already use it; try a different combination.</sys:String>
+
+    <!-- Settings -->
+    <sys:String x:Key="Settings.Title">PricePin Settings</sys:String>
+    <sys:String x:Key="Settings.Version">Version</sys:String>
+
+    <!-- Nav -->
+    <sys:String x:Key="Nav.General">General</sys:String>
+    <sys:String x:Key="Nav.Widgets">Widgets</sys:String>
+    <sys:String x:Key="Nav.Coins">Coins</sys:String>
+    <sys:String x:Key="Nav.Appearance">Appearance</sys:String>
+    <sys:String x:Key="Nav.Data">Data &amp; about</sys:String>
+
+    <!-- Picker -->
+    <sys:String x:Key="Picker.AddList">+ List</sys:String>
+    <sys:String x:Key="Picker.AddBar">+ Ticker bar</sys:String>
+
+    <!-- General -->
+    <sys:String x:Key="General.Startup">STARTUP</sys:String>
+    <sys:String x:Key="General.StartWithWindows">Start PricePin when Windows starts</sys:String>
+    <sys:String x:Key="General.Language">LANGUAGE</sys:String>
+    <sys:String x:Key="General.LanguageSystem">Same as Windows</sys:String>
+    <sys:String x:Key="General.LanguageHint">Want PricePin in your language? Translations are welcome on GitHub.</sys:String>
+    <sys:String x:Key="General.Shortcuts">KEYBOARD SHORTCUTS</sys:String>
+    <sys:String x:Key="General.PressShortcut">Press a shortcut</sys:String>
+    <sys:String x:Key="General.ToggleWidgets">Show or hide all widgets</sys:String>
+    <sys:String x:Key="General.ToggleClickThrough">Turn click-through on or off</sys:String>
+    <sys:String x:Key="General.ShortcutHint">Click a box and press the keys (use Ctrl, Alt, Shift or Win plus a key). Backspace clears it.</sys:String>
+    <sys:String x:Key="General.Updates">UPDATES</sys:String>
+    <sys:String x:Key="General.AutoUpdate">Download updates automatically</sys:String>
+
+    <!-- Update -->
+    <sys:String x:Key="Update.CheckNow">Check now</sys:String>
+    <sys:String x:Key="Update.Download">Download</sys:String>
+    <sys:String x:Key="Update.Restart">Restart to update</sys:String>
+    <sys:String x:Key="Update.Portable">Automatic updates work in the installed version. Get the installer from GitHub Releases.</sys:String>
+    <sys:String x:Key="Update.Idle">PricePin checks for updates every few hours.</sys:String>
+    <sys:String x:Key="Update.Checking">Checking for updates…</sys:String>
+    <sys:String x:Key="Update.UpToDate">You have the latest version ({0}).</sys:String>
+    <sys:String x:Key="Update.Available">Version {0} is available.</sys:String>
+    <sys:String x:Key="Update.Downloading">Downloading version {0}… {1}%</sys:String>
+    <sys:String x:Key="Update.Ready">Version {0} is ready. Restart PricePin to finish updating.</sys:String>
+    <sys:String x:Key="Update.Failed">Couldn't check for updates. {0}</sys:String>
+    <sys:String x:Key="Update.NotifyTitle">PricePin {0} is ready</sys:String>
+    <sys:String x:Key="Update.NotifyBody">Restart from the tray menu to update now, or it will update the next time PricePin starts.</sys:String>
+
+    <!-- Widgets -->
+    <sys:String x:Key="Widgets.Intro">Add up to eight: for example a list on one screen and a ticker bar along the top of another.</sys:String>
+    <sys:String x:Key="Widgets.This">THIS WIDGET</sys:String>
+    <sys:String x:Key="Widgets.Name">Name</sys:String>
+    <sys:String x:Key="Widgets.Layout">Layout</sys:String>
+    <sys:String x:Key="Widgets.List">List</sys:String>
+    <sys:String x:Key="Widgets.Bar">Ticker bar</sys:String>
+    <sys:String x:Key="Widgets.Size">Size</sys:String>
+    <sys:String x:Key="Widgets.Small">Small</sys:String>
+    <sys:String x:Key="Widgets.Medium">Medium</sys:String>
+    <sys:String x:Key="Widgets.Large">Large</sys:String>
+    <sys:String x:Key="Widgets.Show">Show this widget</sys:String>
+    <sys:String x:Key="Widgets.BarSection">TICKER BAR</sys:String>
+    <sys:String x:Key="Widgets.Position">Position</sys:String>
+    <sys:String x:Key="Widgets.Top">Top of screen</sys:String>
+    <sys:String x:Key="Widgets.Bottom">Bottom</sys:String>
+    <sys:String x:Key="Widgets.Floating">Floating</sys:String>
+    <sys:String x:Key="Widgets.Reserve">Reserve screen space (other windows won't cover it)</sys:String>
+    <sys:String x:Key="Widgets.Width">Width</sys:String>
+    <sys:String x:Key="Widgets.Scroll">Scroll the coins</sys:String>
+    <sys:String x:Key="Widgets.Speed">Speed</sys:String>
+    <sys:String x:Key="Widgets.ScrollHint">Hovering the bar pauses it so you can read or click.</sys:String>
+    <sys:String x:Key="Widgets.ListSection">LIST</sys:String>
+    <sys:String x:Key="Widgets.ShowNames">Show coin names</sys:String>
+    <sys:String x:Key="Widgets.ShowSparklines">Show 24h sparklines</sys:String>
+    <sys:String x:Key="Widgets.ShowHeadings">Show column headings</sys:String>
+    <sys:String x:Key="Widgets.Window">WINDOW</sys:String>
+    <sys:String x:Key="Widgets.Topmost">Stay on top of other windows</sys:String>
+    <sys:String x:Key="Widgets.ClickThrough">Click-through (mouse passes through)</sys:String>
+    <sys:String x:Key="Widgets.ClickThroughHint">Turn it off again here, from the tray icon, or with {0}.</sys:String>
+
+    <!-- Coins -->
+    <sys:String x:Key="Coins.ShowIn">SHOW PRICES IN</sys:String>
+    <sys:String x:Key="Coins.QuoteHint">Binance has no USD pairs, so USD prices come from USDT there. Not every coin trades in every currency.</sys:String>
+    <sys:String x:Key="Coins.Reset">Reset to defaults</sys:String>
+    <sys:String x:Key="Coins.Yours">YOUR COINS</sys:String>
+    <sys:String x:Key="Coins.DragHint">Drag to reorder. Each widget has its own list.</sys:String>
+    <sys:String x:Key="Coins.Add">ADD COINS</sys:String>
+    <sys:String x:Key="Coins.Search">Search coins, or paste a contract address</sys:String>
+    <sys:String x:Key="Coins.Already">Already added</sys:String>
+    <sys:String x:Key="Coins.AddAnyway">Add {0} anyway</sys:String>
+    <sys:String x:Key="Coins.Count">{0} of {1}</sys:String>
+    <sys:String x:Key="Coins.Loading">Loading coin list…</sys:String>
+    <sys:String x:Key="Coins.Loaded">{0:N0} coins available in {1}</sys:String>
+    <sys:String x:Key="Coins.LoadFailed">Couldn't load the coin list. You can still add a coin by typing its symbol.</sys:String>
+    <sys:String x:Key="Coins.NotListed">Not listed on supported exchanges</sys:String>
+
+    <!-- Appearance -->
+    <sys:String x:Key="Appearance.Theme">THEME</sys:String>
+    <sys:String x:Key="Appearance.System">Follow Windows</sys:String>
+    <sys:String x:Key="Appearance.Dark">Dark</sys:String>
+    <sys:String x:Key="Appearance.Light">Light</sys:String>
+    <sys:String x:Key="Appearance.Accent">Accent colour</sys:String>
+
+    <!-- Data -->
+    <sys:String x:Key="Data.Source">DATA SOURCE</sys:String>
+    <sys:String x:Key="Data.About">ABOUT</sys:String>
+    <sys:String x:Key="Data.AboutText">Free and open source (MIT). No account, no tracking: prices come straight from public exchange feeds. Coin logos from cryptocurrency-icons (CC0) and CoinGecko.</sys:String>
+    <sys:String x:Key="Data.Project">Project page on GitHub</sys:String>
+    <sys:String x:Key="Data.OpenFolder">Open settings folder</sys:String>
+
+    <!-- Alerts and tray icon (v1.1) -->
+    <sys:String x:Key="Nav.Alerts">Alerts</sys:String>
+    <sys:String x:Key="Menu.Alerts">Price alerts…</sys:String>
+    <sys:String x:Key="Alerts.New">NEW ALERT</sys:String>
+    <sys:String x:Key="Alerts.Coin">Coin</sys:String>
+    <sys:String x:Key="Alerts.When">When it</sys:String>
+    <sys:String x:Key="Alerts.Above">Goes above</sys:String>
+    <sys:String x:Key="Alerts.Below">Goes below</sys:String>
+    <sys:String x:Key="Alerts.Rises">Rises by (24h)</sys:String>
+    <sys:String x:Key="Alerts.Falls">Falls by (24h)</sys:String>
+    <sys:String x:Key="Alerts.Value">Value</sys:String>
+    <sys:String x:Key="Alerts.RepeatLabel">Repeat every time (otherwise the alert turns off after it fires)</sys:String>
+    <sys:String x:Key="Alerts.AddButton">Add alert</sys:String>
+    <sys:String x:Key="Alerts.Yours">YOUR ALERTS</sys:String>
+    <sys:String x:Key="Alerts.Empty">No alerts yet. Add one above and PricePin will let you know, as long as it's running.</sys:String>
+    <sys:String x:Key="Alerts.Sound">Play a sound</sys:String>
+    <sys:String x:Key="Alerts.Hint">Alerts appear as Windows notifications. Do not disturb can hold them back.</sys:String>
+    <sys:String x:Key="Alerts.Paused">Paused: prices are showing in {0}</sys:String>
+    <sys:String x:Key="Alerts.Repeats">Repeats</sys:String>
+    <sys:String x:Key="Alerts.Once">Once</sys:String>
+    <sys:String x:Key="Alerts.LastFired">last alert {0}</sys:String>
+    <sys:String x:Key="Alerts.Now">Now {0}</sys:String>
+    <sys:String x:Key="Alerts.BadSymbol">Type a coin symbol, like BTC.</sys:String>
+    <sys:String x:Key="Alerts.BadValue">Type a number greater than zero.</sys:String>
+    <sys:String x:Key="Alerts.TooMany">You can have up to {0} alerts.</sys:String>
+    <sys:String x:Key="Alerts.DescAbove">{0} above {1}</sys:String>
+    <sys:String x:Key="Alerts.DescBelow">{0} below {1}</sys:String>
+    <sys:String x:Key="Alerts.DescRises">{0} up {1}% in 24h</sys:String>
+    <sys:String x:Key="Alerts.DescFalls">{0} down {1}% in 24h</sys:String>
+    <sys:String x:Key="Alerts.NotifyLine">Now {0}</sys:String>
+    <sys:String x:Key="Alerts.NotifyLineChange">Now {0} · {1} (24h)</sys:String>
+    <sys:String x:Key="Alerts.NotifyMany">{0} price alerts</sys:String>
+    <sys:String x:Key="Tray.Title">TRAY ICON</sys:String>
+    <sys:String x:Key="Tray.Logo">PricePin logo</sys:String>
+    <sys:String x:Key="Tray.Hint">Show a coin's price in the taskbar's notification area: green when it's up over 24h, red when it's down.</sys:String>
+
+    <!-- Portfolio and privacy (v1.2) -->
+    <sys:String x:Key="Nav.Portfolio">Portfolio</sys:String>
+    <sys:String x:Key="Menu.Privacy">Hide amounts</sys:String>
+    <sys:String x:Key="General.TogglePrivacy">Hide or show portfolio amounts</sys:String>
+    <sys:String x:Key="Portfolio.Total">TOTAL VALUE</sys:String>
+    <sys:String x:Key="Portfolio.Today">24h</sys:String>
+    <sys:String x:Key="Portfolio.Profit">Profit / loss</sys:String>
+    <sys:String x:Key="Portfolio.Add">ADD A HOLDING</sys:String>
+    <sys:String x:Key="Portfolio.Amount">Amount</sys:String>
+    <sys:String x:Key="Portfolio.Cost">Avg. buy price</sys:String>
+    <sys:String x:Key="Portfolio.Optional">optional, in {0}</sys:String>
+    <sys:String x:Key="Portfolio.AddButton">Add</sys:String>
+    <sys:String x:Key="Portfolio.Yours">YOUR HOLDINGS</sys:String>
+    <sys:String x:Key="Portfolio.Empty">Nothing here yet. Add what you own to see its value live in your widgets.</sys:String>
+    <sys:String x:Key="Portfolio.Privacy">Privacy mode: hide amounts and values</sys:String>
+    <sys:String x:Key="Portfolio.PrivacyHint">For screen sharing and streaming. Prices stay visible. Toggle it any time with {0}.</sys:String>
+    <sys:String x:Key="Portfolio.LocalNote">Your holdings are saved only on this PC, in the settings file. Nothing is sent anywhere.</sys:String>
+    <sys:String x:Key="Portfolio.BadAmount">Type an amount greater than zero.</sys:String>
+    <sys:String x:Key="Portfolio.TooMany">You can track up to {0} coins.</sys:String>
+    <sys:String x:Key="Portfolio.Summary">Portfolio {0} {1}</sys:String>
+    <sys:String x:Key="Portfolio.Widget">PORTFOLIO</sys:String>
+    <sys:String x:Key="Widgets.ShowHoldings">Show my holdings and portfolio total</sys:String>
+    <sys:String x:Key="Portfolio.ValueColumn">Value</sys:String>
+
+    <!-- Charts and market overview (v1.3) -->
+    <sys:String x:Key="Menu.Market">Market overview…</sys:String>
+    <sys:String x:Key="Coin.ChartHint">Double-click for the chart</sys:String>
+    <sys:String x:Key="Detail.Day">1D</sys:String>
+    <sys:String x:Key="Detail.Week">1W</sys:String>
+    <sys:String x:Key="Detail.Month">1M</sys:String>
+    <sys:String x:Key="Detail.Year">1Y</sys:String>
+    <sys:String x:Key="Detail.High">High</sys:String>
+    <sys:String x:Key="Detail.Low">Low</sys:String>
+    <sys:String x:Key="Detail.Change">Change</sys:String>
+    <sys:String x:Key="Detail.Volume">Volume</sys:String>
+    <sys:String x:Key="Detail.Source">Chart from {0}</sys:String>
+    <sys:String x:Key="Detail.Loading">Loading chart…</sys:String>
+    <sys:String x:Key="Detail.NoData">No exchange has a {0} chart in {1}. Try another currency in Settings → Coins.</sys:String>
+    <sys:String x:Key="Detail.SetAlert">Set alert</sys:String>
+    <sys:String x:Key="Detail.AddHolding">Add to portfolio</sys:String>
+    <sys:String x:Key="Market.Title">Market overview</sys:String>
+    <sys:String x:Key="Market.Cap">TOTAL CRYPTO MARKET CAP</sys:String>
+    <sys:String x:Key="Market.BtcDominance">BTC DOMINANCE</sys:String>
+    <sys:String x:Key="Market.EthDominance">ETH DOMINANCE</sys:String>
+    <sys:String x:Key="Market.FearGreed">FEAR &amp; GREED INDEX</sys:String>
+    <sys:String x:Key="Market.ExtremeFear">Extreme fear</sys:String>
+    <sys:String x:Key="Market.Fear">Fear</sys:String>
+    <sys:String x:Key="Market.Neutral">Neutral</sys:String>
+    <sys:String x:Key="Market.Greed">Greed</sys:String>
+    <sys:String x:Key="Market.ExtremeGreed">Extreme greed</sys:String>
+    <sys:String x:Key="Market.YourCoins">YOUR COINS TODAY</sys:String>
+    <sys:String x:Key="Market.Gainers">Top gainers</sys:String>
+    <sys:String x:Key="Market.Losers">Top losers</sys:String>
+    <sys:String x:Key="Market.Updated">Updated {0}.</sys:String>
+    <sys:String x:Key="Market.Sources">Market data from CoinGecko, Fear &amp; Greed Index from alternative.me.</sys:String>
+    <sys:String x:Key="Market.LoadFailed">Couldn't load market data right now. It will try again in a few minutes.</sys:String>
+
+    <!-- v1.4: DEX tokens, quick search, change period -->
+    <sys:String x:Key="Coin.Chain">Chain</sys:String>
+    <sys:String x:Key="Coin.MarketCap">Market cap</sys:String>
+    <sys:String x:Key="Coin.Liquidity">Liquidity</sys:String>
+    <sys:String x:Key="Period.Hour">1h</sys:String>
+    <sys:String x:Key="Period.Day">24h</sys:String>
+    <sys:String x:Key="Period.Week">7d</sys:String>
+    <sys:String x:Key="Period.HourLong">Last hour</sys:String>
+    <sys:String x:Key="Period.DayLong">Last 24 hours</sys:String>
+    <sys:String x:Key="Period.WeekLong">Last 7 days</sys:String>
+    <sys:String x:Key="Widgets.Change">Change over</sys:String>
+    <sys:String x:Key="Widgets.ChangeHint">The change and the sparkline cover this span. Alerts and the portfolio always use 24 hours.</sys:String>
+    <sys:String x:Key="Menu.ShowChange">Show change for</sys:String>
+    <sys:String x:Key="Menu.QuickSearch">Quick search…</sys:String>
+    <sys:String x:Key="General.QuickSearch">Open quick search</sys:String>
+    <sys:String x:Key="Coins.DexLiquidity">Liquidity {0}</sys:String>
+    <sys:String x:Key="Coins.DexSearching">Searching DEX tokens…</sys:String>
+    <sys:String x:Key="Coins.DexFailed">Couldn't reach DexScreener, so DEX tokens aren't shown right now.</sys:String>
+    <sys:String x:Key="Coins.DexNone">No DEX tokens with enough liquidity match.</sys:String>
+    <sys:String x:Key="Coins.DexHint">Tokens on Solana, Base, BNB Chain, Ethereum and other chains show up too. You can also paste a contract address.</sys:String>
+    <sys:String x:Key="Detail.OpenDex">Open this pool on DexScreener</sys:String>
+    <sys:String x:Key="Quick.Title">Quick search</sys:String>
+    <sys:String x:Key="Quick.Placeholder">Search any coin, or paste a contract address</sys:String>
+    <sys:String x:Key="Quick.Chart">Open chart</sys:String>
+    <sys:String x:Key="Quick.AddToWidget">Add to widget</sys:String>
+    <sys:String x:Key="Quick.Added">Added to {0}.</sys:String>
+    <sys:String x:Key="Quick.AlreadyIn">Already in {0}.</sys:String>
+    <sys:String x:Key="Quick.Full">{0} is full. Remove a coin in Settings first.</sys:String>
+    <sys:String x:Key="Quick.NothingFound">Nothing found.</sys:String>
+    <sys:String x:Key="Quick.Keys">↑↓ choose · Enter chart · Ctrl+Enter add · Esc close</sys:String>
+    <!-- v1.5: news, whale and liquidation radar, network fees -->
+    <sys:String x:Key="Menu.Pulse">News, whales &amp; fees…</sys:String>
+    <sys:String x:Key="Menu.ShowNews">Show headlines</sys:String>
+    <sys:String x:Key="Menu.ShowFees">Show network fees</sys:String>
+    <sys:String x:Key="Widgets.ShowNews">Show the latest crypto headlines</sys:String>
+    <sys:String x:Key="Widgets.ShowFees">Show Bitcoin and Ethereum network fees</sys:String>
+    <sys:String x:Key="Pulse.Title">News, whales, fees, calendar &amp; odds</sys:String>
+    <sys:String x:Key="Pulse.News">News</sys:String>
+    <sys:String x:Key="Pulse.Radar">Whales</sys:String>
+    <sys:String x:Key="Pulse.Fees">Fees</sys:String>
+    <sys:String x:Key="Ago.Now">just now</sys:String>
+    <sys:String x:Key="Ago.Minutes">{0}m ago</sys:String>
+    <sys:String x:Key="Ago.Hours">{0}h ago</sys:String>
+    <sys:String x:Key="Ago.Days">{0}d ago</sys:String>
+    <sys:String x:Key="News.OnlyMyCoins">Only news about my coins</sys:String>
+    <sys:String x:Key="News.NotifyHeld">Notify me about news on coins I hold</sys:String>
+    <sys:String x:Key="News.Loading">Loading headlines…</sys:String>
+    <sys:String x:Key="News.Offline">Couldn't reach the news sites. Trying again in a few minutes.</sys:String>
+    <sys:String x:Key="News.SomeFeeds">{0} of {1} news sites answered.</sys:String>
+    <sys:String x:Key="News.NoneForMyCoins">No recent headlines about your coins.</sys:String>
+    <sys:String x:Key="News.OpenTip">Open the article in your browser</sys:String>
+    <sys:String x:Key="News.Sources">Headlines from CoinDesk, Cointelegraph, Decrypt, The Block and Bitcoin Magazine, refreshed every 5 minutes.</sys:String>
+    <sys:String x:Key="News.NotifyTitle">News about {0}</sys:String>
+    <sys:String x:Key="News.NotifyMany">{0} new headlines about your coins</sys:String>
+    <sys:String x:Key="Radar.WhaleBuy">whale buy</sys:String>
+    <sys:String x:Key="Radar.WhaleSell">whale sell</sys:String>
+    <sys:String x:Key="Radar.LongLiquidated">long liquidated</sys:String>
+    <sys:String x:Key="Radar.ShortLiquidated">short liquidated</sys:String>
+    <sys:String x:Key="Radar.Detail">{0} at {1}</sys:String>
+    <sys:String x:Key="Radar.LongsHour">LONGS LIQUIDATED · 1H</sys:String>
+    <sys:String x:Key="Radar.ShortsHour">SHORTS LIQUIDATED · 1H</sys:String>
+    <sys:String x:Key="Radar.BuysHour">WHALE BUYS · 1H</sys:String>
+    <sys:String x:Key="Radar.SellsHour">WHALE SELLS · 1H</sys:String>
+    <sys:String x:Key="Radar.All">All</sys:String>
+    <sys:String x:Key="Radar.Whales">Whales</sys:String>
+    <sys:String x:Key="Radar.Liquidations">Liquidations</sys:String>
+    <sys:String x:Key="Radar.Listening">Listening… big trades and liquidations appear here as they happen.</sys:String>
+    <sys:String x:Key="Radar.Settings">Radar settings</sys:String>
+    <sys:String x:Key="Radar.MinWhale">Smallest whale trade</sys:String>
+    <sys:String x:Key="Radar.MinLiquidation">Smallest liquidation</sys:String>
+    <sys:String x:Key="Radar.OnlyMyCoins">Only my coins</sys:String>
+    <sys:String x:Key="Radar.Notify">Notify me about very large events</sys:String>
+    <sys:String x:Key="Radar.Sources">Trades from {0} spot, liquidations from {1} futures.</sys:String>
+    <sys:String x:Key="Radar.Waiting">No data yet from: {0}. Still connecting, or blocked on this network.</sys:String>
+    <sys:String x:Key="Radar.WaitingTrades">trades</sys:String>
+    <sys:String x:Key="Radar.WaitingLiquidations">liquidations</sys:String>
+    <sys:String x:Key="Fees.Title">Network fees</sys:String>
+    <sys:String x:Key="Fees.Bitcoin">BITCOIN · SAT/VB</sys:String>
+    <sys:String x:Key="Fees.Ethereum">ETHEREUM GAS</sys:String>
+    <sys:String x:Key="Fees.Fastest">Next block</sys:String>
+    <sys:String x:Key="Fees.HalfHour">30 min</sys:String>
+    <sys:String x:Key="Fees.Hour">1 hour</sys:String>
+    <sys:String x:Key="Fees.Economy">Economy</sys:String>
+    <sys:String x:Key="Fees.Base">Base fee</sys:String>
+    <sys:String x:Key="Fees.Tip">Tip</sys:String>
+    <sys:String x:Key="Fees.SatVb">{0} sat/vB</sys:String>
+    <sys:String x:Key="Fees.Gwei">{0} gwei</sys:String>
+    <sys:String x:Key="Fees.BtcCost">A typical payment costs about {0} now.</sys:String>
+    <sys:String x:Key="Fees.EthCost">Sending ETH costs about {0} now.</sys:String>
+    <sys:String x:Key="Fees.Alerts">FEE ALERTS</sys:String>
+    <sys:String x:Key="Fees.GasBelow">Notify me when Ethereum gas is at or below</sys:String>
+    <sys:String x:Key="Fees.BtcBelow">Notify me when the Bitcoin fee is at or below</sys:String>
+    <sys:String x:Key="Fees.Off">off</sys:String>
+    <sys:String x:Key="Fees.AlertsHint">Leave empty to turn off. You get one notification, and another only after fees have gone back up.</sys:String>
+    <sys:String x:Key="Fees.GasAlertTitle">Ethereum gas is below {0} gwei</sys:String>
+    <sys:String x:Key="Fees.BtcAlertTitle">Bitcoin fee is below {0} sat/vB</sys:String>
+    <sys:String x:Key="Fees.AlertBody">Now {0}. {1}</sys:String>
+    <sys:String x:Key="Fees.Offline">Couldn't reach the fee sources. Trying again in a minute.</sys:String>
+    <sys:String x:Key="Fees.Sources">Bitcoin fees from mempool.space, Ethereum gas from public Ethereum nodes. Refreshed every minute.</sys:String>
+    <!-- v1.6: anonymous usage count (on by default, with an off switch) -->
+    <sys:String x:Key="Usage.Title">PricePin counts its users anonymously</sys:String>
+    <sys:String x:Key="Usage.Body">PricePin is free and made in spare time. Knowing roughly how many people use it, and which versions of Windows they have, helps decide what to work on. So once a day, PricePin sends one anonymous "I'm running" message.</sys:String>
+    <sys:String x:Key="Usage.WhatSent">WHAT'S SENT</sys:String>
+    <sys:String x:Key="Usage.Sent">The PricePin version, your Windows version, the app's language, and whether it's installed or portable. It goes to Aptabase, which doesn't store IP addresses or device IDs.</sys:String>
+    <sys:String x:Key="Usage.WhatNot">WHAT'S NEVER SENT</sys:String>
+    <sys:String x:Key="Usage.NotSent">Your coins, alerts, holdings, settings, name or anything you type.</sys:String>
+    <sys:String x:Key="Usage.Later">You can turn it off now, or any time in Settings → General.</sys:String>
+    <sys:String x:Key="Usage.Yes">OK</sys:String>
+    <sys:String x:Key="Usage.No">Turn it off</sys:String>
+    <sys:String x:Key="Usage.Section">USAGE STATISTICS</sys:String>
+    <sys:String x:Key="Usage.Toggle">Send an anonymous daily usage count</sys:String>
+    <sys:String x:Key="Usage.Hint">Once a day: the PricePin version, Windows version, language and install type. Never your coins, alerts, holdings or anything you type.</sys:String>
+
+    <!-- v1.7: calendar and smart alerts -->
+    <sys:String x:Key="Menu.Calendar">Event calendar…</sys:String>
+    <sys:String x:Key="Menu.ShowEvents">Show next event</sys:String>
+    <sys:String x:Key="Widgets.ShowEvents">Show a countdown to the next big market event</sys:String>
+    <sys:String x:Key="Pulse.Calendar">Calendar</sys:String>
+    <sys:String x:Key="Calendar.NextHalving">NEXT BITCOIN HALVING</sys:String>
+    <sys:String x:Key="Calendar.HalvingDate">Expected around {0}</sys:String>
+    <sys:String x:Key="Calendar.HalvingDetail">Block {0} · {1} blocks to go</sys:String>
+    <sys:String x:Key="Calendar.Halving">Bitcoin halving</sys:String>
+    <sys:String x:Key="Calendar.Fomc">Fed interest rate decision</sys:String>
+    <sys:String x:Key="Calendar.Cpi">US inflation (CPI)</sys:String>
+    <sys:String x:Key="Calendar.Remind">Remind me before an event starts</sys:String>
+    <sys:String x:Key="Calendar.RemindOff">Off</sys:String>
+    <sys:String x:Key="Calendar.RemindMinutes">{0} min</sys:String>
+    <sys:String x:Key="Calendar.Remind1h">1 hour</sys:String>
+    <sys:String x:Key="Calendar.AllCountries">Show other countries too, not just the US</sys:String>
+    <sys:String x:Key="Calendar.Forecast">Forecast {0}</sys:String>
+    <sys:String x:Key="Calendar.Previous">Previous {0}</sys:String>
+    <sys:String x:Key="Calendar.Loading">Loading the calendar…</sys:String>
+    <sys:String x:Key="Calendar.Empty">No big events coming up.</sys:String>
+    <sys:String x:Key="Calendar.SourcesDown">Couldn't reach {0}. Showing what's available.</sys:String>
+    <sys:String x:Key="Calendar.RemindTitle">{0} {1}</sys:String>
+    <sys:String x:Key="Calendar.Now">now</sys:String>
+    <sys:String x:Key="Calendar.Started">started</sys:String>
+    <sys:String x:Key="Calendar.InMinutes">in {0}m</sys:String>
+    <sys:String x:Key="Calendar.InHours">in {0}h {1}m</sys:String>
+    <sys:String x:Key="Calendar.InDays">in {0}d {1}h</sys:String>
+    <sys:String x:Key="Calendar.InDaysOnly">in {0} days</sys:String>
+    <sys:String x:Key="Calendar.Today">Today</sys:String>
+    <sys:String x:Key="Calendar.Tomorrow">Tomorrow</sys:String>
+    <sys:String x:Key="Calendar.Sources">This week's high-impact releases from Forex Factory, Fed and CPI dates from the Federal Reserve and BLS, halving estimate from mempool.space. Times are in your time zone.</sys:String>
+    <sys:String x:Key="Pulse.Odds">Odds</sys:String>
+    <sys:String x:Key="Menu.Odds">Prediction odds…</sys:String>
+    <sys:String x:Key="Menu.ShowOdds">Show prediction odds</sys:String>
+    <sys:String x:Key="Widgets.ShowOdds">Show the odds of your pinned prediction market</sys:String>
+    <sys:String x:Key="Odds.OnlyMyCoins">Only markets about my coins</sys:String>
+    <sys:String x:Key="Odds.NotifyMoves">Notify me when a pinned market moves 10 points</sys:String>
+    <sys:String x:Key="Odds.Loading">Loading the odds…</sys:String>
+    <sys:String x:Key="Odds.Offline">Couldn't reach Polymarket or Kalshi. Check your connection.</sys:String>
+    <sys:String x:Key="Odds.SourceDown">Couldn't reach {0}. Showing the other market.</sys:String>
+    <sys:String x:Key="Odds.NoneForMyCoins">No markets about your coins right now.</sys:String>
+    <sys:String x:Key="Odds.Pin">Pin to the top and watch for big moves</sys:String>
+    <sys:String x:Key="Odds.Unpin">Unpin</sys:String>
+    <sys:String x:Key="Odds.OpenTip">Open this market in your browser</sys:String>
+    <sys:String x:Key="Odds.Yes">Yes</sys:String>
+    <sys:String x:Key="Odds.Points">{0} pts</sys:String>
+    <sys:String x:Key="Odds.Volume">{0} today</sys:String>
+    <sys:String x:Key="Odds.Ends">ends {0}</sys:String>
+    <sys:String x:Key="Odds.EndsOn">ends {0}</sys:String>
+    <sys:String x:Key="Odds.MoveTitle">Odds moved: {0}</sys:String>
+    <sys:String x:Key="Odds.MoveBody">{0}{1} → {2} on {3}</sys:String>
+    <sys:String x:Key="Odds.Sources">Odds from Polymarket and Kalshi: the price traders pay for each answer, read as the chance they give it. It is what people are betting, not advice. Refreshes every 5 minutes.</sys:String>
+    <sys:String x:Key="Smart.Title">SMART ALERTS</sys:String>
+    <sys:String x:Key="Smart.Hint">These watch the coins on your widgets and in your portfolio, and notify you when something unusual happens.</sys:String>
+    <sys:String x:Key="Smart.FastMove">Notify me when a coin moves fast</sys:String>
+    <sys:String x:Key="Smart.Within">within</sys:String>
+    <sys:String x:Key="Smart.Minutes">{0} min</sys:String>
+    <sys:String x:Key="Smart.OneHour">1 hour</sys:String>
+    <sys:String x:Key="Smart.VolumeSpike">Notify me about volume spikes</sys:String>
+    <sys:String x:Key="Smart.NormalVolume">its normal hourly volume</sys:String>
+    <sys:String x:Key="Smart.NewListings">Notify me when an exchange lists a new coin</sys:String>
+    <sys:String x:Key="Smart.ListingsHint">Checks Binance, Coinbase, Kraken and Bybit every 30 minutes.</sys:String>
+    <sys:String x:Key="Smart.MoveUpTitle">{0} up {1}% in {2}</sys:String>
+    <sys:String x:Key="Smart.MoveDownTitle">{0} down {1}% in {2}</sys:String>
+    <sys:String x:Key="Smart.MoveBody">{0} → {1}</sys:String>
+    <sys:String x:Key="Smart.VolumeTitle">{0} volume spike: {1}× normal</sys:String>
+    <sys:String x:Key="Smart.VolumeBody">The last hour traded {0}× an average hour. Price {1} in that hour ({2}).</sys:String>
+    <sys:String x:Key="Smart.ListingTitle">New on {0}: {1}</sys:String>
+    <sys:String x:Key="Smart.ListingBody">{1} started trading {0}.</sys:String>
+    <sys:String x:Key="Smart.ListingsTitle">{0} new coins listed</sys:String>
+    <sys:String x:Key="Pulse.Chain">On-chain</sys:String>
+    <sys:String x:Key="Chain.Intro">Big transfers on Bitcoin, Ethereum, Solana and other chains as Whale Alert spots them: coins moving into exchanges (may be sold), out of them, and new stablecoins being minted. Also Bitcoin holder stats and the day's top stories.</sys:String>
+    <sys:String x:Key="Chain.Unofficial">This reads the data whale-alert.io's own website shows, not an official API, so it may stop working at any time. PricePin is not made by Whale Alert. Nothing is downloaded until you turn it on.</sys:String>
+    <sys:String x:Key="Chain.TurnOn">Show Whale Alert data</sys:String>
+    <sys:String x:Key="Chain.OnlyMyCoins">Only transfers of my coins</sys:String>
+    <sys:String x:Key="Chain.Notify">Notify me about transfers of at least</sys:String>
+    <sys:String x:Key="Chain.Loading">Loading Whale Alert data…</sys:String>
+    <sys:String x:Key="Chain.Offline">Couldn't reach Whale Alert. Trying again in a minute.</sys:String>
+    <sys:String x:Key="Chain.Blocked">Whale Alert refused the request from your network. Trying again later.</sys:String>
+    <sys:String x:Key="Chain.NoneForMyCoins">No big transfers of your coins yet.</sys:String>
+    <sys:String x:Key="Chain.Transfers">Big transfers</sys:String>
+    <sys:String x:Key="Chain.Stories">Top stories</sys:String>
+    <sys:String x:Key="Chain.AvgBuy">BTC average buy price</sys:String>
+    <sys:String x:Key="Chain.ProfitRatio">BTC profit ratio</sys:String>
+    <sys:String x:Key="Chain.Realized">BTC realized profit</sys:String>
+    <sys:String x:Key="Chain.Volume">BTC on-chain volume</sys:String>
+    <sys:String x:Key="Chain.Holders">BTC supply: short-term vs long-term holders</sys:String>
+    <sys:String x:Key="Chain.HoldersSplit">{0}% short-term · {1}% long-term</sys:String>
+    <sys:String x:Key="Chain.AvgBuyTip">The average price every bitcoin last moved at. When the price is below it, the average holder is at a loss.</sys:String>
+    <sys:String x:Key="Chain.ProfitRatioTip">Coins spent at a profit versus at a loss. Above 1, holders who sell are taking profit on average.</sys:String>
+    <sys:String x:Key="Chain.RealizedTip">Profit minus loss locked in by coins that moved.</sys:String>
+    <sys:String x:Key="Chain.NotifyTitle">{0} moved ({1})</sys:String>
+    <sys:String x:Key="Chain.OpenTip">Open this transaction on whale-alert.io</sys:String>
+    <sys:String x:Key="Chain.Sources">Data from whale-alert.io, refreshed every minute while this tab is open. Changes are against the previous day.</sys:String>
+    <sys:String x:Key="Chain.Settings">Settings</sys:String>
+</ResourceDictionary>
